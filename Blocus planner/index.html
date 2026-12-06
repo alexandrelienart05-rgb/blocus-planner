@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blocus Planner</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <meta name="theme-color" content="#0f1117">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">📘 Blocus<span>Planner</span></div>
+    <nav id="tabs">
+      <span class="navlbl">Préparer</span>
+      <button class="tab step" data-act="tab" data-view="subjects"><i>1</i>Matières</button>
+      <button class="tab step" data-act="tab" data-view="blocus"><i>2</i>Mon blocus</button>
+      <button class="tab step" data-act="tab" data-view="templates"><i>3</i>Mes journées</button>
+      <button class="tab step" data-act="tab" data-view="importance"><i>4</i>Importance</button>
+      <button class="tab step" data-act="tab" data-view="calendar"><i>5</i>Calendrier</button>
+      <span class="navsep"></span>
+      <span class="navlbl">Au quotidien</span>
+      <button class="tab" data-act="tab" data-view="today">Aujourd'hui</button>
+      <button class="tab" data-act="tab" data-view="simulator">Simulateur</button>
+      <button class="tab" data-act="tab" data-view="settings">⚙️</button>
+    </nav>
+    <button class="btn primary" data-act="focus-open">🎯 Mode focus</button>
+  </header>
+
+  <div id="banner"></div>
+  <main id="view"></main>
+
+  <div id="modal" class="modal hidden">
+    <div class="modal-box">
+      <button class="x" data-act="modal-close" title="Fermer">✕</button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+  <div id="toast"></div>
+  <input type="file" id="importFile" accept="application/json,.json" hidden>
+
+  <script src="app.js"></script>
+</body>
+</html>

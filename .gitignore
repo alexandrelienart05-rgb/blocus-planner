@@ -1,0 +1,17 @@
+# réglages locaux de Claude
+.claude/
+
+# dépendances et fichiers générés (se recréent avec npm install / npm run dist)
+node_modules/
+blocus-app/dist/
+blocus-app/www/
+
+# clés de signature Android : ne JAMAIS les publier
+*.jks
+*.keystore
+local.properties
+
+# système
+.DS_Store
+Thumbs.db
+desktop.ini

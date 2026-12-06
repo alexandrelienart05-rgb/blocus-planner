@@ -1,0 +1,6 @@
+{
+  "appId": "be.blocusplanner.app",
+  "appName": "Blocus Planner",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0f1117" }
+}

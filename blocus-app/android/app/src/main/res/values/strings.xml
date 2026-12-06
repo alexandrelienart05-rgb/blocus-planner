@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Blocus Planner</string>
+    <string name="title_activity_main">Blocus Planner</string>
+    <string name="package_name">be.blocusplanner.app</string>
+    <string name="custom_url_scheme">be.blocusplanner.app</string>
+</resources>

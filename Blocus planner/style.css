@@ -343,3 +343,12 @@ label.radio input { margin-top: 3px; accent-color: var(--accent); }
   .slider > :first-child { grid-column: 1 / -1; }
   .slider input[type=range] { min-width: 0; }
 }
+@media (max-width: 700px) {
+  .tl-row { grid-template-columns: 52px 1fr; gap: 6px 10px; }
+  .tl-row > :first-child { grid-row: span 2; align-self: start; }
+  .tl-actions { flex-wrap: wrap; }
+  .tl-actions select { flex: 1 1 100%; max-width: none; }
+}
+
+a.btn { text-decoration: none; display: inline-flex; align-items: center; }
+a.btn.primary { color: #fff; }

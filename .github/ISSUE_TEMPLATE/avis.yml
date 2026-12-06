@@ -1,0 +1,39 @@
+name: 💬 Donner mon avis
+description: Ce qui t'aide, ce qui manque, ou un bug dans Blocus Planner
+title: "Avis : "
+labels: ["avis"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre une minute pour donner ton avis sur **Blocus Planner** 🙏
+        Tout est utile, même une seule phrase.
+  - type: dropdown
+    id: note
+    attributes:
+      label: Globalement, l'app t'aide pour ton blocus ?
+      options:
+        - "⭐⭐⭐⭐⭐ Beaucoup"
+        - "⭐⭐⭐⭐ Plutôt oui"
+        - "⭐⭐⭐ Moyen"
+        - "⭐⭐ Pas vraiment"
+        - "⭐ Pas du tout"
+  - type: textarea
+    id: aime
+    attributes:
+      label: Ce que tu aimes / ce qui t'a été utile
+  - type: textarea
+    id: manque
+    attributes:
+      label: Ce qui t'a manqué, paru compliqué, ou un bug
+      description: Pour un bug, dis sur quel écran et ce que tu faisais.
+  - type: dropdown
+    id: appareil
+    attributes:
+      label: Sur quoi l'utilises-tu ?
+      multiple: true
+      options:
+        - Ordinateur (navigateur)
+        - Ordinateur (app Windows)
+        - Téléphone Android
+        - iPhone

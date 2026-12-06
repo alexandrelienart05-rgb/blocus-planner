@@ -284,6 +284,17 @@ function toast(msg, ms = 2600) {
 }
 function openModal(fn) { modalRender = fn; $('#modal-body').innerHTML = fn(); $('#modal').classList.remove('hidden'); }
 function refreshModal() { if (modalRender) $('#modal-body').innerHTML = modalRender(); }
+// ---------- ton avis ----------
+const FEEDBACK_URL = 'https://github.com/alexandrelienart05-rgb/blocus-planner/issues/new?template=avis.yml';
+const feedbackBox = () => `<h3>💬 Ton avis</h3>
+  <p>Blocus Planner est un projet étudiant, fait pendant le blocus 🙂. Dis-moi ce qui t'aide, ce qui manque ou ce qui bugue :
+  chaque retour sert à améliorer l'app.</p>
+  <ul class="muted" style="margin:0 0 14px;padding-left:18px">
+    <li>Ce que tu aimes / ce qui t'a été utile</li>
+    <li>Ce qui t'a manqué ou paru compliqué</li>
+    <li>Un bug ? Dis sur quel écran et ce que tu faisais</li></ul>
+  <div class="row"><a class="btn primary" href="${FEEDBACK_URL}" target="_blank" rel="noopener">✍️ Donner mon avis</a>
+  <span class="muted">s'ouvre dans ton navigateur</span></div>`;
 function closeModal() { modalRender = null; $('#modal').classList.add('hidden'); }
 
 function pbar(label, val, max, color, right) {
@@ -1737,6 +1748,7 @@ document.addEventListener('click', e => {
     case 'focus-sched': startBlockFocus(A.date, A.bid); break;
     case 'prompt-dismiss': dismissed.add(A.bid); schedPrompt = null; renderBanner(); break;
     case 'focus-open': openModal(() => focusPicker()); break;
+    case 'feedback': openModal(feedbackBox); break;
     case 'fp-preset': $('#fpMin').value = A.m; break;
     case 'focus-start': startFocus({ subjectId: $('#fpSubj').value || null, minutes: clamp(+$('#fpMin').value || 25, 1, 300) }); break;
     case 'focus-break': startFocus({ kind: 'break', minutes: S.settings.breakMinutes, subjectId: null }); break;
